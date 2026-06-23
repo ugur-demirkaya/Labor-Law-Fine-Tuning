@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Env
+.env
+.env.local
+.env.production
+
+# GGUF model (940 MB, train with Colab notebook)
+*.gguf
+training/*.gguf
+
+# Logs
+*.log
+*.err.log
+
+# Data cache
+models/
+.cache/
+hf_cache/
+huggingface/
+.ipynb_checkpoints/
+
+# Test outputs
+test_outputs/
